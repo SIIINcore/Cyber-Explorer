@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.sln.cache
+
+# Built application
+publish/
+Publish/
+
+# Assets if too large (use Git LFS if needed)
+**/Assets/UI/Original/*
+**/Assets/UI/Processed/*
+
+# Logs
+*.log
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
